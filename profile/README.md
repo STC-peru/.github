@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🚀 STC — Software Technology Creation
+# 🚀 STC — Software The Creation
 
 ### Comunidad colaborativa de desarrolladores peruanos dedicada a la creación de software, innovación tecnológica y construcción de soluciones digitales.
 
